@@ -3,8 +3,8 @@ package constants;
 public class AppConstants {
     // Database Constants
     public static final String DB_URL = "jdbc:mysql://localhost:3306/airline_reservation";
-    public static final String DB_USER = "root";
-    public static final String DB_PASSWORD = "nikunj_jnukin";
+    public static final String DB_USER = "YOUR_DATABASE_USERNAME";
+    public static final String DB_PASSWORD = "YOUR_DATABASE_PASSWORD";
     
     // Application Constants
     public static final String APP_TITLE = "SkyWings Airlines - Reservation System";
